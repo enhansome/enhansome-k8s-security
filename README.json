@@ -21,7 +21,7 @@
                 "open_issues": 57,
                 "owner": "kelseyhightower",
                 "repo": "kubernetes-the-hard-way",
-                "stars": 50899,
+                "stars": 50904,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:13:02.915Z"
@@ -118,10 +118,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T07:00:48Z",
-                "open_issues": 3252,
+                "open_issues": 3268,
                 "owner": "kubernetes",
                 "repo": "kubernetes",
-                "stars": 129351,
+                "stars": 129391,
                 "topics": [
                   "cncf",
                   "containers",
@@ -176,7 +176,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -199,7 +199,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -222,7 +222,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -245,7 +245,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -275,7 +275,7 @@
                 "open_issues": 32,
                 "owner": "kodekloudhub",
                 "repo": "certified-kubernetes-administrator-course",
-                "stars": 11057,
+                "stars": 11062,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:13:02.915Z"
@@ -624,7 +624,7 @@
                     "open_issues": 28,
                     "owner": "madhuakula",
                     "repo": "kubernetes-goat",
-                    "stars": 5967,
+                    "stars": 5969,
                     "topics": [
                       "blueteam",
                       "cloud-native",
@@ -761,7 +761,7 @@
                     "open_issues": 6,
                     "owner": "ASCIT31",
                     "repo": "Dark-Moon",
-                    "stars": 1322,
+                    "stars": 1323,
                     "topics": [
                       "active-directory",
                       "ai-penetration-testing",
@@ -946,11 +946,11 @@
                     "id": 316098156,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T07:02:10Z",
-                    "open_issues": 505,
+                    "last_commit": "2026-11-30T14:53:16Z",
+                    "open_issues": 513,
                     "owner": "kubearmor",
                     "repo": "KubeArmor",
-                    "stars": 2648,
+                    "stars": 2647,
                     "topics": [
                       "bpf",
                       "containers",
@@ -980,11 +980,11 @@
                     "id": 395283401,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T14:00:10Z",
-                    "open_issues": 122,
+                    "last_commit": "2026-11-30T15:37:39Z",
+                    "open_issues": 98,
                     "owner": "kubescape",
                     "repo": "kubescape",
-                    "stars": 12004,
+                    "stars": 12009,
                     "topics": [
                       "best-practice",
                       "devops",
@@ -1124,7 +1124,7 @@
                     "open_issues": 144,
                     "owner": "deepfence",
                     "repo": "ThreatMapper",
-                    "stars": 5335,
+                    "stars": 5337,
                     "topics": [
                       "cloud-native",
                       "cloudsecurity",
@@ -1201,11 +1201,11 @@
                     "id": 49986046,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-23T06:46:58Z",
-                    "open_issues": 59,
+                    "last_commit": "2026-11-30T16:03:18Z",
+                    "open_issues": 60,
                     "owner": "falcosecurity",
                     "repo": "falco",
-                    "stars": 9627,
+                    "stars": 9632,
                     "topics": [
                       "cloud-native",
                       "cncf",
@@ -1237,7 +1237,7 @@
                     "open_issues": 28,
                     "owner": "controlplaneio",
                     "repo": "kubesec",
-                    "stars": 1489,
+                    "stars": 1491,
                     "topics": [
                       "hacktoberfest",
                       "kubernetes",
@@ -1260,8 +1260,8 @@
                     "id": 94779471,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-23T19:32:55Z",
-                    "open_issues": 115,
+                    "last_commit": "2026-11-30T13:02:14Z",
+                    "open_issues": 114,
                     "owner": "aquasecurity",
                     "repo": "kube-bench",
                     "stars": 8276,
@@ -1290,8 +1290,8 @@
                     "id": 1290665409,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T07:38:51Z",
-                    "open_issues": 54,
+                    "last_commit": "2026-11-30T16:18:28Z",
+                    "open_issues": 55,
                     "owner": "draugr-dev",
                     "repo": "draugr",
                     "stars": 30,
@@ -1332,10 +1332,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T10:32:29Z",
-                    "open_issues": 345,
+                    "open_issues": 353,
                     "owner": "aquasecurity",
                     "repo": "trivy",
-                    "stars": 39876,
+                    "stars": 39913,
                     "topics": [
                       "containers",
                       "devsecops",
@@ -1521,8 +1521,8 @@
                     "id": 181724380,
                     "language": "C",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T09:43:08Z",
-                    "open_issues": 441,
+                    "last_commit": "2026-11-30T11:55:17Z",
+                    "open_issues": 440,
                     "owner": "inspektor-gadget",
                     "repo": "inspektor-gadget",
                     "stars": 2981,
@@ -1752,11 +1752,11 @@
                     "id": 313628863,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T13:40:27Z",
-                    "open_issues": 382,
+                    "last_commit": "2026-11-30T10:59:55Z",
+                    "open_issues": 397,
                     "owner": "external-secrets",
                     "repo": "external-secrets",
-                    "stars": 6969,
+                    "stars": 6971,
                     "topics": [
                       "external-secrets",
                       "hacktoberfest",
@@ -1779,11 +1779,11 @@
                     "id": 395283401,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T14:00:10Z",
-                    "open_issues": 122,
+                    "last_commit": "2026-11-30T15:37:39Z",
+                    "open_issues": 98,
                     "owner": "kubescape",
                     "repo": "kubescape",
-                    "stars": 12004,
+                    "stars": 12009,
                     "topics": [
                       "best-practice",
                       "devops",
@@ -1870,10 +1870,10 @@
                     "language": "Open Policy Agent",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T19:05:46Z",
-                    "open_issues": 345,
+                    "open_issues": 346,
                     "owner": "Checkmarx",
                     "repo": "kics",
-                    "stars": 2754,
+                    "stars": 2756,
                     "topics": [
                       "appsec",
                       "cloudnative",
@@ -1970,8 +1970,8 @@
                     "id": 1090379351,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:34:36Z",
-                    "open_issues": 49,
+                    "last_commit": "2026-11-30T14:39:55Z",
+                    "open_issues": 42,
                     "owner": "venslabs",
                     "repo": "vens",
                     "stars": 26,
@@ -2000,11 +2000,11 @@
                     "id": 203456148,
                     "language": "Python",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T08:03:57Z",
-                    "open_issues": 196,
+                    "last_commit": "2026-11-30T15:20:23Z",
+                    "open_issues": 198,
                     "owner": "bunkerity",
                     "repo": "bunkerweb",
-                    "stars": 11335,
+                    "stars": 11341,
                     "topics": [
                       "antibot",
                       "cybersecurity",
@@ -2042,7 +2042,7 @@
                     "id": 1135473716,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T05:44:05Z",
+                    "last_commit": "2026-11-30T15:27:36Z",
                     "open_issues": 116,
                     "owner": "kubestellar",
                     "repo": "console",
@@ -2063,8 +2063,8 @@
                     "id": 1146314565,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-26T16:48:13Z",
-                    "open_issues": 23,
+                    "last_commit": "2026-11-30T07:24:09Z",
+                    "open_issues": 25,
                     "owner": "pii-shield",
                     "repo": "pii-shield",
                     "stars": 179,
@@ -2208,7 +2208,7 @@
                     "id": 1276326233,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T13:27:53Z",
+                    "last_commit": "2026-11-30T15:13:05Z",
                     "open_issues": 6,
                     "owner": "luiacuaniello",
                     "repo": "perspectivegraph",
@@ -2312,7 +2312,7 @@
                     "open_issues": 2,
                     "owner": "Runtime-Radar",
                     "repo": "runtime-radar",
-                    "stars": 167,
+                    "stars": 166,
                     "topics": [
                       "ebpf",
                       "k8s",
@@ -2352,7 +2352,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -2375,7 +2375,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -2398,7 +2398,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -2442,7 +2442,7 @@
                 "open_issues": 98,
                 "owner": "kubernetes",
                 "repo": "community",
-                "stars": 13079,
+                "stars": 13082,
                 "topics": [
                   "kubernetes"
                 ]
@@ -2520,7 +2520,7 @@
                     "open_issues": 111,
                     "owner": "ramitsurana",
                     "repo": "awesome-kubernetes",
-                    "stars": 16150,
+                    "stars": 16148,
                     "topics": [
                       "aws",
                       "azure",
@@ -2614,11 +2614,11 @@
                     "id": 97318812,
                     "language": "Python",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-29T07:37:07Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T08:38:10Z",
+                    "open_issues": 1,
                     "owner": "rootsongjc",
                     "repo": "awesome-cloud-native",
-                    "stars": 2557,
+                    "stars": 2558,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -2675,7 +2675,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:00:12.193Z",
+    "last_updated": "2026-11-30T16:41:15.103Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list for Awesome Kubernetes Security resources",
@@ -2684,10 +2684,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-06T15:05:23Z",
-      "open_issues": 18,
+      "open_issues": 19,
       "owner": "magnologan",
       "repo": "awesome-k8s-security",
-      "stars": 2013,
+      "stars": 2014,
       "topics": []
     },
     "original_repository_sha": "c036dc23f8a3d14c136e69a64aa0fe9ae3288ef5",
