@@ -44,7 +44,7 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Kubernetes: Getting Started](https://azure.microsoft.com/en-us/overview/kubernetes-getting-started/)
 
-[Kubernetes The Hard Way - Kelsey Hightower](https://github.com/kelseyhightower/kubernetes-the-hard-way) ⭐ 50,904 | 🐛 57 | 📅 2025-04-10
+[Kubernetes The Hard Way - Kelsey Hightower](https://github.com/kelseyhightower/kubernetes-the-hard-way) ⭐ 50,915 | 🐛 58 | 📅 2025-04-10
 
 [Kubernetes Challenge](https://github.com/hector-vido/kubernetes-challenge) 🇧🇷
 
@@ -68,7 +68,7 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Kubernetes.io](https://kubernetes.io/)
 
-[Kubernetes GitHub](https://github.com/kubernetes/kubernetes) ⭐ 129,391 | 🐛 3,268 | 🌐 Go | 📅 2026-11-27
+[Kubernetes GitHub](https://github.com/kubernetes/kubernetes) ⭐ 129,465 | 🐛 3,306 | 🌐 Go | 📅 2026-12-01
 
 [Kubernetes Security and Disclosure Information](https://kubernetes.io/docs/reference/issues-security/security/)
 
@@ -82,15 +82,15 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [CNCF STAG Mailing List](https://lists.cncf.io/g/cncf-tag-security)
 
-[Kubernetes SIG Security](https://github.com/kubernetes/community/tree/master/sig-security) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes SIG Security](https://github.com/kubernetes/community/tree/master/sig-security) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
 [Kubernetes SIG Security Meeting Notes](https://docs.google.com/document/d/1GgmmNYN88IZ2v2NBiO3gdU8Riomm0upge_XNVxEYXp0/edit)
 
-[Kubernetes SIG Auth (Authorization, Authentication, and Cluster Security Policy)](https://github.com/kubernetes/community/tree/master/sig-auth) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes SIG Auth (Authorization, Authentication, and Cluster Security Policy)](https://github.com/kubernetes/community/tree/master/sig-auth) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
-[Kubernetes Security Audit 2019 Results](https://github.com/kubernetes/community/tree/master/sig-security/security-audit-2019) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes Security Audit 2019 Results](https://github.com/kubernetes/community/tree/master/sig-security/security-audit-2019) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
-[Kubernetes Security Audit 2021 RFP](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2021/RFP.md) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes Security Audit 2021 RFP](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2021/RFP.md) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
 ## Talks and Videos
 
@@ -226,7 +226,7 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 ## Certifications
 
-* [Certified Kubernetes Administrator (CKA) Course](https://github.com/kodekloudhub/certified-kubernetes-administrator-course) ⭐ 11,062 | 🐛 32 | 🌐 Shell | 📅 2026-09-01
+* [Certified Kubernetes Administrator (CKA) Course](https://github.com/kodekloudhub/certified-kubernetes-administrator-course) ⭐ 11,066 | 🐛 32 | 🌐 Shell | 📅 2026-09-01
 
 * [Certified Kubernetes Security Specialist (CKS)](https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist) ⭐ 2,137 | 🐛 1 | 🌐 AGS Script | 📅 2026-03-14
 
@@ -342,29 +342,29 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [CNCF Security Audits](https://github.com/magnologan/cncf-security-audits) ⭐ 39 | 🐛 0 | 📅 2021-01-13
 
-[Kube Security Lab: Learn from Kuberenetes attacks using Ansible and KinD](https://github.com/raesene/kube_security_lab) ⭐ 289 | 🐛 4 | 🌐 Python | 📅 2026-03-19
+[Kube Security Lab: Learn from Kuberenetes attacks using Ansible and KinD](https://github.com/raesene/kube_security_lab) ⭐ 290 | 🐛 4 | 🌐 Python | 📅 2026-03-19
 
 [OCP Pipeline Lab: Learn enterprise OpenShift supply-chain controls — CRQ gate, unprivileged buildah, manual promotion — on one laptop](https://github.com/ryanGTR/ocp-pipeline-lab) ⭐ 0 | 🐛 0 | 🌐 Shell | 📅 2026-08-26
 
 ### Attacking
 
-[Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,323 | 🐛 6 | 🌐 Python | 📅 2026-11-22
+[Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,334 | 🐛 6 | 🌐 Python | 📅 2026-11-22
 
-[kdigger](https://github.com/quarkslab/kdigger) ⭐ 492 | 🐛 1 | 🌐 Go | 📅 2025-11-07
+[kdigger](https://github.com/quarkslab/kdigger) ⭐ 493 | 🐛 1 | 🌐 Go | 📅 2025-11-07
 
-[kube-hunter](https://github.com/aquasecurity/kube-hunter) ⭐ 5,093 | 🐛 84 | 🌐 Python | 📅 2024-03-19
+[kube-hunter](https://github.com/aquasecurity/kube-hunter) ⭐ 5,095 | 🐛 84 | 🌐 Python | 📅 2024-03-19
 
 [kubeletctl](https://github.com/cyberark/kubeletctl) ⭐ 918 | 🐛 7 | 🌐 Go | 📅 2025-08-06
 
-[kubesploit](https://github.com/cyberark/kubesploit) ⭐ 1,228 | 🐛 0 | 🌐 Go | 📅 2025-02-03
+[kubesploit](https://github.com/cyberark/kubesploit) ⭐ 1,229 | 🐛 0 | 🌐 Go | 📅 2025-02-03
 
-[Peirates](https://github.com/inguardians/peirates) ⭐ 1,502 | 🐛 24 | 🌐 Go | 📅 2026-11-11
+[Peirates](https://github.com/inguardians/peirates) ⭐ 1,503 | 🐛 24 | 🌐 Go | 📅 2026-11-11
 
 ### Defending
 
-[KubeArmor - Cloud-native runtime protection](https://github.com/kubearmor/KubeArmor) ⭐ 2,647 | 🐛 513 | 🌐 Go | 📅 2026-11-30
+[KubeArmor - Cloud-native runtime protection](https://github.com/kubearmor/KubeArmor) ⭐ 2,649 | 🐛 504 | 🌐 Go | 📅 2026-12-01
 
-[Kubescape - Kubernetes is deployed securely according to NSA-CISA and the MITRE ATT\&CK® frameworks](https://github.com/armosec/kubescape) ⭐ 12,009 | 🐛 98 | 🌐 Go | 📅 2026-11-30
+[Kubescape - Kubernetes is deployed securely according to NSA-CISA and the MITRE ATT\&CK® frameworks](https://github.com/armosec/kubescape) ⭐ 12,021 | 🐛 100 | 🌐 Go | 📅 2026-12-01
 
 [segspec - Extract network dependencies from app configs and generate Kubernetes NetworkPolicies](https://github.com/dormstern/segspec) ⭐ 16 | 🐛 0 | 🌐 Go | 📅 2026-05-06
 
@@ -374,23 +374,23 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kubeaudit](https://github.com/Shopify/kubeaudit) ⚠️ Archived
 
-[Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper) ⭐ 5,337 | 🐛 144 | 🌐 TypeScript | 📅 2026-06-01
+[Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper) ⭐ 5,336 | 🐛 144 | 🌐 TypeScript | 📅 2026-06-01
 
-[Defensia - WAF, intrusion detection, and automated blocking for Kubernetes nodes and Linux servers](https://github.com/defensia/agent) ⭐ 7 | 🐛 9 | 🌐 Go | 📅 2026-11-28
+[Defensia - WAF, intrusion detection, and automated blocking for Kubernetes nodes and Linux servers](https://github.com/defensia/agent) ⭐ 7 | 🐛 9 | 🌐 Go | 📅 2026-12-01
 
-[falco](https://github.com/falcosecurity/falco) ⭐ 9,632 | 🐛 60 | 🌐 C++ | 📅 2026-11-30
+[falco](https://github.com/falcosecurity/falco) ⭐ 9,634 | 🐛 61 | 🌐 C++ | 📅 2026-11-30
 
 [kubesec](https://github.com/controlplaneio/kubesec) ⭐ 1,491 | 🐛 28 | 🌐 Go | 📅 2026-10-08
 
-[kube-bench](https://github.com/aquasecurity/kube-bench) ⭐ 8,276 | 🐛 114 | 🌐 Go | 📅 2026-11-30
+[kube-bench](https://github.com/aquasecurity/kube-bench) ⭐ 8,281 | 🐛 114 | 🌐 Go | 📅 2026-11-30
 
-[Draugr - Checks a live cluster against the CIS Benchmark, natively or through kube-bench, scans the images a namespace runs, and ranks each finding by the component's exposure and criticality](https://github.com/draugr-dev/draugr) ⭐ 30 | 🐛 55 | 🌐 Go | 📅 2026-11-30
+[Draugr - Checks a live cluster against the CIS Benchmark, natively or through kube-bench, scans the images a namespace runs, and ranks each finding by the component's exposure and criticality](https://github.com/draugr-dev/draugr) ⭐ 30 | 🐛 50 | 🌐 Go | 📅 2026-12-01
 
-[trivy](https://github.com/aquasecurity/trivy) ⭐ 39,913 | 🐛 353 | 🌐 Go | 📅 2026-11-27
+[trivy](https://github.com/aquasecurity/trivy) ⭐ 39,942 | 🐛 362 | 🌐 Go | 📅 2026-12-01
 
 [MKIT](https://github.com/darkbitio/mkit) ⚠️ Archived
 
-[kubetap](https://github.com/soluble-ai/kubetap) ⭐ 653 | 🐛 19 | 🌐 Go | 📅 2023-08-30
+[kubetap](https://github.com/soluble-ai/kubetap) ⭐ 652 | 🐛 19 | 🌐 Go | 📅 2023-08-30
 
 [kube-forensics](https://github.com/keikoproj/kube-forensics) ⭐ 235 | 🐛 23 | 🌐 Go | 📅 2026-10-12
 
@@ -400,7 +400,7 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Kube PodSecurityPolicy Advisor](https://github.com/sysdiglabs/kube-psp-advisor) ⚠️ Archived
 
-[Inspektor Gadget](https://github.com/kinvolk/inspektor-gadget) ⭐ 2,981 | 🐛 440 | 🌐 C | 📅 2026-11-30
+[Inspektor Gadget](https://github.com/kinvolk/inspektor-gadget) ⭐ 2,983 | 🐛 437 | 🌐 C | 📅 2026-12-01
 
 [Starboard](https://github.com/aquasecurity/starboard) ⭐ 1,379 | 🐛 59 | 🌐 Go | 📅 2026-06-10
 
@@ -408,7 +408,7 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Helm-Snyk](https://github.com/snyk-labs/helm-snyk) ⚠️ Archived
 
-[Krane](https://github.com/appvia/krane) ⭐ 750 | 🐛 48 | 🌐 Ruby | 📅 2026-11-24
+[Krane](https://github.com/appvia/krane) ⭐ 751 | 🐛 48 | 🌐 Ruby | 📅 2026-11-24
 
 [rakkess](https://github.com/corneliusweig/rakkess) ⭐ 1,407 | 🐛 16 | 🌐 Go | 📅 2023-04-05
 
@@ -416,21 +416,21 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Kubernetes Security - Best Practice Guide](https://github.com/freach/kubernetes-security-best-practice) ⭐ 2,702 | 🐛 12 | 📅 2019-09-11
 
-[External Secrets](https://github.com/external-secrets/external-secrets) ⭐ 6,971 | 🐛 397 | 🌐 Go | 📅 2026-11-30
+[External Secrets](https://github.com/external-secrets/external-secrets) ⭐ 6,974 | 🐛 394 | 🌐 Go | 📅 2026-12-01
 
-[kubescape](https://github.com/armosec/kubescape) ⭐ 12,009 | 🐛 98 | 🌐 Go | 📅 2026-11-30
+[kubescape](https://github.com/armosec/kubescape) ⭐ 12,021 | 🐛 100 | 🌐 Go | 📅 2026-12-01
 
 [KubeLinter](https://github.com/stackrox/kube-linter) ⭐ 3,533 | 🐛 103 | 🌐 Go | 📅 2026-11-25
 
 [Open Policy Agent](https://www.openpolicyagent.org)
 
-[Gatekeeper](https://github.com/open-policy-agent/gatekeeper) ⭐ 4,305 | 🐛 198 | 🌐 Go | 📅 2026-11-25
+[Gatekeeper](https://github.com/open-policy-agent/gatekeeper) ⭐ 4,305 | 🐛 201 | 🌐 Go | 📅 2026-12-01
 
 [Kyverno](https://kyverno.io)
 
 [Kubewarden](https://kubewarden.io)
 
-[KICS - Keeping Infrastructure as Code Secure](https://github.com/Checkmarx/kics) ⭐ 2,756 | 🐛 346 | 🌐 Open Policy Agent | 📅 2026-11-27
+[KICS - Keeping Infrastructure as Code Secure](https://github.com/Checkmarx/kics) ⭐ 2,758 | 🐛 348 | 🌐 Open Policy Agent | 📅 2026-11-27
 
 [cnspec - cloud-native security and policy project](https://cnspec.io)
 
@@ -442,11 +442,11 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Audit Radar](https://github.com/vsenatorov/auditvision) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2026-03-29
 
-[vens - Prioritize vulnerabilities by real risk, not just CVSS. Takes a Trivy or Grype scan and scores each CVE based on your system's actual context.](https://github.com/venslabs/vens) ⭐ 26 | 🐛 42 | 🌐 Go | 📅 2026-11-30
+[vens - Prioritize vulnerabilities by real risk, not just CVSS. Takes a Trivy or Grype scan and scores each CVE based on your system's actual context.](https://github.com/venslabs/vens) ⭐ 26 | 🐛 41 | 🌐 Go | 📅 2026-11-30
 
-[BunkerWeb - Open-source WAF/WAAP, reverse proxy, and Kubernetes Ingress/Gateway API controller for securing web applications and APIs](https://github.com/bunkerity/bunkerweb) ⭐ 11,341 | 🐛 198 | 🌐 Python | 📅 2026-11-30
+[BunkerWeb - Open-source WAF/WAAP, reverse proxy, and Kubernetes Ingress/Gateway API controller for securing web applications and APIs](https://github.com/bunkerity/bunkerweb) ⭐ 11,344 | 🐛 198 | 🌐 Python | 📅 2026-12-01
 
-[KubeStellar Console - Open source AI-powered multi-cluster Kubernetes dashboard](https://github.com/kubestellar/console) ⭐ 155 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-30
+[KubeStellar Console - Open source AI-powered multi-cluster Kubernetes dashboard](https://github.com/kubestellar/console) ⭐ 155 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-01
 
 [PII-Shield - Zero-code log sanitization sidecar for Kubernetes that redacts PII from logs](https://github.com/pii-shield/pii-shield) ⭐ 179 | 🐛 25 | 🌐 Go | 📅 2026-11-30
 
@@ -456,25 +456,25 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Aegis-DevOps - Checks AI agents' kubectl, Terraform and cloud CLI commands against signed, authority-checked policy before they run](https://github.com/moneytool/aegis-devops) ⭐ 1 | 🐛 1 | 🌐 Python | 📅 2026-11-08
 
-[PerspectiveGraph - Attack paths across Kubernetes RBAC, cloud IAM and scanner findings, flagged in the pull request that opens them](https://github.com/luiacuaniello/perspectivegraph) ⭐ 10 | 🐛 6 | 🌐 Go | 📅 2026-11-30
+[PerspectiveGraph - Attack paths across Kubernetes RBAC, cloud IAM and scanner findings, flagged in the pull request that opens them](https://github.com/luiacuaniello/perspectivegraph) ⭐ 10 | 🐛 12 | 🌐 Go | 📅 2026-12-01
 
-[cosign-verify-init](https://github.com/fabiocicerchia/cosign-verify-init) ⭐ 0 | 🐛 1 | 🌐 HTML | 📅 2026-11-25 - Kubernetes init container that verifies cosign image signatures before the workload starts.
+[cosign-verify-init](https://github.com/fabiocicerchia/cosign-verify-init) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-11-30 - Kubernetes init container that verifies cosign image signatures before the workload starts.
 
 [rbac-auditor](https://github.com/fabiocicerchia/rbac-auditor) ⚠️ Archived - Dumps and diffs Kubernetes RBAC: wildcard grants, cluster-admin bindings, unused SAs, who-can queries.
 
-[Runtime Radar - An open-source solution for monitoring runtime security events in containerized environments](https://github.com/Runtime-Radar/runtime-radar) ⭐ 166 | 🐛 2 | 🌐 Go | 📅 2026-11-16
+[Runtime Radar - An open-source solution for monitoring runtime security events in containerized environments](https://github.com/Runtime-Radar/runtime-radar) ⭐ 166 | 🐛 6 | 🌐 Go | 📅 2026-12-01
 
 ## Papers
 
-[Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
-[Kubernetes Security Whitepaper - June 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes Security Whitepaper - June 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
-[Kubernetes Threat Model - June 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Threat%20Model.pdf) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Kubernetes Threat Model - June 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Threat%20Model.pdf) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
 [Kubernetes Attack Tree](https://github.com/cncf/financial-user-group/tree/master/projects/k8s-threat-model) ⚠️ Archived
 
-[Attacking Kubernetes - A Guide for Administrators and Penetration Testers](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/AtredisPartners_Attacking_Kubernetes-v1.0.pdf) ⭐ 13,082 | 🐛 98 | 🌐 Jupyter Notebook | 📅 2026-11-27
+[Attacking Kubernetes - A Guide for Administrators and Penetration Testers](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/AtredisPartners_Attacking_Kubernetes-v1.0.pdf) ⭐ 13,082 | 🐛 96 | 🌐 Jupyter Notebook | 📅 2026-12-01
 
 [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes/)
 
@@ -535,13 +535,13 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [awesome-kubernetes-security](https://github.com/ksoclabs/awesome-kubernetes-security) ⭐ 970 | 🐛 13 | 📅 2023-12-15
 
-[awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,148 | 🐛 111 | 🌐 Shell | 📅 2026-10-31
+[awesome-kubernetes](https://github.com/ramitsurana/awesome-kubernetes) ⭐ 16,148 | 🐛 106 | 🌐 Shell | 📅 2026-11-30
 
 [awesome-istio](https://github.com/mstrYoda/awesome-istio) ⭐ 147 | 🐛 1 | 📅 2026-04-24
 
 [awesome-falco](https://github.com/developer-guy/awesome-falco) ⭐ 201 | 🐛 1 | 📅 2021-07-28
 
-[awesome-cloud-native](https://github.com/rootsongjc/awesome-cloud-native) ⭐ 2,558 | 🐛 1 | 🌐 Python | 📅 2026-11-30
+[awesome-cloud-native](https://github.com/rootsongjc/awesome-cloud-native) ⭐ 2,558 | 🐛 2 | 🌐 Python | 📅 2026-11-30
 
 [awesome-opa](https://github.com/anderseknert/awesome-opa) ⭐ 905 | 🐛 12 | 📅 2026-11-04
 
@@ -553,4 +553,4 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
